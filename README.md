@@ -99,11 +99,11 @@ languages:   [Malay, English]
 
 <br><br>
 
-### 🐍 Contribution activity
+### 📊 Contribution activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ikmal1270/Ikmal1270/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Ikmal1270/Ikmal1270/output/snake-light.svg" width="100%" alt="Contribution graph being eaten by a snake">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ikmal1270/Ikmal1270/output/skyline-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ikmal1270/Ikmal1270/output/skyline-light.svg" width="100%" alt="Contributions over the last 12 months, drawn as a 3D bar chart, with current streak, longest streak, best day and most active day">
 </picture>
 
 <div align="center">
