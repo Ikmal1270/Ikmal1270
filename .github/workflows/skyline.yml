@@ -30,3 +30,13 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Point the README at the new image so GitHub's image cache refreshes
+        run: |
+          v=$(sha256sum dist/skyline-dark.svg dist/skyline-light.svg | sha256sum | cut -c1-10)
+          sed -i -E "s#(skyline-(dark|light)\.svg)(\?v=[0-9a-f]+)?#\1?v=$v#g" README.md
+          if git diff --quiet README.md; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh contribution skyline" README.md
+          git push
