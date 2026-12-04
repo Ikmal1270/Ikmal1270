@@ -43,6 +43,17 @@ languages:   [Malay, English]
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Ikmal1270/packetlens"><img src="https://raw.githubusercontent.com/Ikmal1270/Ikmal1270/main/assets/project-packetlens.svg" width="100%" alt="PacketLens threat report"></a>
+      <h4>PacketLens &nbsp;<sub>open source · portable Windows app</sub></h4>
+      Translates a Wireshark capture into plain English: every packet decoded layer by layer and explained, with hosts, domains, web requests and encrypted sites pulled out. Detects port scans, floods, brute force, ARP spoofing, DNS tunneling and cleartext credentials, maps each to MITRE ATT&amp;CK, and links every finding to the packets behind it, in one interactive report.
+      <br><br>
+      <code>Python</code> <code>dpkt</code> <code>MITRE ATT&amp;CK</code> <code>Network forensics</code> <code>85 tests</code>
+      <br><br>
+      <a href="https://github.com/Ikmal1270/packetlens"><b>View repository →</b></a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Ikmal1270/SpareBlok"><img src="https://raw.githubusercontent.com/Ikmal1270/Ikmal1270/main/assets/project-spareblok.svg" width="100%" alt="SpareBlok dashboard"></a>
       <h4>SpareBlok &nbsp;<sub>open source</sub></h4>
@@ -73,7 +84,6 @@ languages:   [Malay, English]
 | **Mesra Bayar** | Multi-tenant F&B point of sale with QR self-ordering, a kitchen display and inventory costing; row-level security keeps every tenant's data apart | Next.js, Supabase, PostgreSQL |
 | **Enterprise XDR & SIEM** | Wazuh manager and Suricata IDS on a production server, with a custom SOC dashboard | Wazuh, Suricata |
 | **HERMES** | Merges multi-source pentest output into one AI-written report mapped to MITRE ATT&CK | Python, DeepSeek API |
-| **PCAP threat detection** | Flags DoS, port scans and brute-force attempts in raw packet captures | Python, network forensics |
 | **Campus network automation** | Deploys OSPF, VLANs and ACLs across a multi-block campus topology | Python, Netmiko, GNS3 |
 | **[Automated vulnerability scan](https://github.com/Ikmal1270/AUTOMATED-VULNERABILITY-SCAN-V1)** | Automated vulnerability scanning pipeline | Python |
 
