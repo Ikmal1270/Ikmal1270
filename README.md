@@ -112,8 +112,8 @@ languages:   [Malay, English]
 ### 📊 Contribution activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ikmal1270/Ikmal1270/output/skyline-dark.svg?v=f2e1207cf5">
-  <img src="https://raw.githubusercontent.com/Ikmal1270/Ikmal1270/output/skyline-light.svg?v=f2e1207cf5" width="100%" alt="Contributions over the last 12 months, drawn as a 3D bar chart, with current streak, longest streak, best day and most active day">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ikmal1270/Ikmal1270/output/skyline-dark.svg?v=90c04dade0">
+  <img src="https://raw.githubusercontent.com/Ikmal1270/Ikmal1270/output/skyline-light.svg?v=90c04dade0" width="100%" alt="Contributions over the last 12 months, drawn as a 3D bar chart, with current streak, longest streak, best day and most active day">
 </picture>
 
 <div align="center">
